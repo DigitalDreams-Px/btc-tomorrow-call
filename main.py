@@ -12,6 +12,9 @@ US spot ETFs shed ~$1.8B last week, and markets price a ~96% chance of a
 
 import os
 
+# Output: writes the call to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
+# Deterministic: the same fixed call string is written on every run.
+
 CALL = (
     "BTC slides to $45,000 tomorrow as the post-quantum relief rally stalls "
     "below $48,764, with $1.8B of ETF outflows last week and a near-certain "
